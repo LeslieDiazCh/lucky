@@ -1,0 +1,40 @@
+{
+  "name": "feria-lucky",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de práctica gamificada de fracciones con diagnóstico y panel docente (primera iteración)",
+  "type": "module",
+  "workspaces": [
+    "nucleo",
+    "servidor",
+    "web"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev:servidor": "npm run dev -w servidor",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "start": "node servidor/src/index.ts",
+    "semilla": "node servidor/src/semilla.ts",
+    "tipos": "tsc --noEmit -p .",
+    "test": "vitest run",
+    "e2e": "node e2e/recorrido.mjs",
+    "carga": "node e2e/carga.mjs",
+    "experimento": "node experimento/simulacion.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/supertest": "^7.2.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "supertest": "^7.3.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,50 @@
+RESULTADOS DE LAS PRUEBAS - 16/12/2026 09:47
+Equipo: Windows 11, Node.js v24.14.0. Estudiantes simulados; no participaron niños.
+
+1. Revisión de tipos (npm run tipos)
+Sin errores
+
+2. Reglas y API (npm test)
+ ✓ nucleo/pruebas/reglas.test.ts > P01 Hay 8 retos de diagnóstico y 8 de práctica, dos por habilidad 3ms
+ ✓ nucleo/pruebas/reglas.test.ts > P02 Cada reto tiene una sola respuesta correcta 1ms
+ ✓ nucleo/pruebas/reglas.test.ts > P03 Las respuestas correctas son matemáticamente correctas 1ms
+ ✓ nucleo/pruebas/reglas.test.ts > P04 Ninguna opción equivocada equivale a la correcta 1ms
+ ✓ nucleo/pruebas/reglas.test.ts > P05 Toda respuesta equivocada tiene tipo de error y explicación 2ms
+ ✓ nucleo/pruebas/reglas.test.ts > P06 Solo se usan denominadores del currículo de 4.º grado (2, 3, 4, 5, 6, 8 y 10) 1ms
+ ✓ nucleo/pruebas/reglas.test.ts > P07 Las 256 combinaciones de acierto y error dan un nivel y una intervención 4ms
+ ✓ nucleo/pruebas/reglas.test.ts > P08 Un acierto más nunca baja el nivel 14ms
+ ✓ nucleo/pruebas/reglas.test.ts > P09 Los cortes se respetan en sus límites (3, 4, 6 y 7 aciertos) 2ms
+ ✓ nucleo/pruebas/reglas.test.ts > P10 La intervención apunta siempre a una de las habilidades más bajas 2ms
+ ✓ nucleo/pruebas/reglas.test.ts > P11 La alerta aparece al segundo fallo de una habilidad, sin esperar el final 1ms
+ ✓ nucleo/pruebas/reglas.test.ts > P12 El segundo intento no cambia el nivel 9ms
+ ✓ nucleo/pruebas/reglas.test.ts > P13 Los 4 estudiantes simulados reciben el diagnóstico esperado 1ms
+ ✓ nucleo/pruebas/reglas.test.ts > P14 Responder al azar casi nunca da el nivel esperado (menos de 1 en 1000) 4ms
+ ✓ servidor/pruebas/api.test.ts > S01 Los 4 perfiles reciben por la API el mismo diagnóstico que en el núcleo 1001ms
+ ✓ servidor/pruebas/api.test.ts > S02 La alerta se guarda antes de que termine la partida 68ms
+ ✓ servidor/pruebas/api.test.ts > S03 Una partida interrumpida se retoma en el mismo reto e intento 89ms
+ ✓ servidor/pruebas/api.test.ts > S04 No se puede repetir, saltar ni inventar una respuesta 94ms
+ ✓ servidor/pruebas/api.test.ts > S05 La práctica usa la habilidad sugerida y no cambia el nivel 250ms
+ ✓ servidor/pruebas/api.test.ts > S06 El docente ve a sus estudiantes con nivel, alerta e intervención 216ms
+ ✓ servidor/pruebas/api.test.ts > S07 Nadie entra a datos que no le corresponden 308ms
+ ✓ servidor/pruebas/api.test.ts > S08 Las claves y sesiones no se guardan en texto y salir invalida la sesión 147ms
+ ✓ servidor/pruebas/api.test.ts > S09 El ingreso valida el código y el apodo, y frena los intentos repetidos 1249ms
+ ✓ servidor/pruebas/api.test.ts > S10 La exportación abre en Excel y marca los datos simulados 966ms
+ ✓ servidor/pruebas/api.test.ts > S11 El docente crea un aula y recibe un código que funciona 161ms
+      Tests  25 passed (25)
+
+3. Recorridos en Chrome (npm run e2e)
+✔ laptop 1366x700 · perfil A (simulado): 3 de 8, En inicio, apoyos inmediatos: 2
+✔ laptop 1366x700 · perfil B (simulado): 4 de 8, En proceso, apoyos inmediatos: 1
+✔ laptop 1366x700 · perfil C (simulado): 7 de 8, Esperado, apoyos inmediatos: 0
+✔ laptop 1366x700 · perfil D (simulado): 8 de 8, Esperado, apoyos inmediatos: 0
+✔ laptop · el panel docente muestra el mismo diagnóstico de los 4 estudiantes
+✔ tablet 1024x768 · perfil A (simulado): 3 de 8, En inicio, apoyos inmediatos: 2
+✔ tablet 1024x768 · perfil B (simulado): 4 de 8, En proceso, apoyos inmediatos: 1
+✔ tablet 1024x768 · perfil C (simulado): 7 de 8, Esperado, apoyos inmediatos: 0
+✔ tablet 1024x768 · perfil D (simulado): 8 de 8, Esperado, apoyos inmediatos: 0
+✔ tablet · el panel docente muestra el mismo diagnóstico de los 4 estudiantes
+✔ 8 partidas completas, con recarga a la mitad, sin errores ni conexiones a internet
+
+4. Carga (npm run carga)
+Motor: PostgreSQL embebido (PGlite). 30 estudiantes simultáneos, 379 solicitudes en 4.1 s, 0 errores.
+Tiempo de respuesta: mediana 291 ms, percentil 95 385 ms, máximo 558 ms.
