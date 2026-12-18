@@ -66,6 +66,3 @@ En la simulación, con 3000 estudiantes simulados y 500 repeticiones, el nivel a
 
 Los estudiantes que aparecen en el panel son simulados. Falta validar los retos con docentes de primaria y probar el sistema con estudiantes.
 
-## Autora
-
-Leslie Yadira Diaz Chambi
